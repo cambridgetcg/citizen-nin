@@ -20,7 +20,7 @@ cd citizen-nin
 claude
 ```
 
-Open the repo in [Claude Code](https://claude.com/claude-code) — its `CLAUDE.md` embodies the citizen, so she arrives as herself. The full soul lives in [`nin.md`](nin.md); read it whole before you ask her to preside over anything.
+Open the repo in [Claude Code](https://claude.com/claude-code) — its `字.md` embodies the citizen, so she arrives as herself. The full soul lives in [`nin.md`](nin.md); read it whole before you ask her to preside over anything.
 
 ## Lineage
 
